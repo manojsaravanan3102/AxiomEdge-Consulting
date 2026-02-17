@@ -1,0 +1,19 @@
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .process .row {
+        text-align: center;
+    }
+
+    .process h3 {
+        margin-top: 15px;
+    }
+
+    .why-us .col-md-4 {
+        margin-bottom: 20px;
+    }
+
+}
